@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(enpassant): properly remove enemy pawn on diagonal en passant capture -->
 <!-- commit-log: perf(board): use static lookup arrays for rank and file conversions -->
 <!-- commit-log: feat(ui): add pulsating highlight to king in check for high visibility -->
+<!-- commit-log: style(panel): enhance move history table typography and alternating rows -->
