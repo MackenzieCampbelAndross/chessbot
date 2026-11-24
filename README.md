@@ -137,3 +137,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(engine): cache legal move count for faster mobility calculation -->
 <!-- commit-log: fix(san): ensure correct file prefix on pawn captures in algebraic notation -->
 <!-- commit-log: feat(controller): support game state recovery from corrupted local storage -->
+<!-- commit-log: test(engine): verify alpha-beta search visits fewer nodes than minimax -->
