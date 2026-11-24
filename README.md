@@ -134,3 +134,4 @@ Contributions must adhere to Conventional Commits, pass all quality gates, and a
 Proprietary software. All rights reserved by MackenzieCampbelAndross.
 
 <!-- commit-log: refactor(moves): optimize square attacked lookup with fast direction breaks -->
+<!-- commit-log: perf(engine): cache legal move count for faster mobility calculation -->
