@@ -132,3 +132,5 @@ Contributions must adhere to Conventional Commits, pass all quality gates, and a
 
 ## 22. Licence Information
 Proprietary software. All rights reserved by MackenzieCampbelAndross.
+
+<!-- commit-log: refactor(moves): optimize square attacked lookup with fast direction breaks -->
