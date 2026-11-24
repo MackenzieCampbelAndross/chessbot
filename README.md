@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(board): refine light and dark square contrast for accessibility -->
 <!-- commit-log: fix(enpassant): properly remove enemy pawn on diagonal en passant capture -->
 <!-- commit-log: perf(board): use static lookup arrays for rank and file conversions -->
+<!-- commit-log: feat(ui): add pulsating highlight to king in check for high visibility -->
