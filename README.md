@@ -146,3 +146,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(panel): enhance move history table typography and alternating rows -->
 <!-- commit-log: docs(architecture): document minimax recursive call tree and pruning conditions -->
 <!-- commit-log: test(moves): verify castling is forbidden when king passes through check -->
+<!-- commit-log: refactor(types): ensure strict typing across move enums and difficulty levels -->
