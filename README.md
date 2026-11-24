@@ -154,3 +154,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(deps): audit react and vite build footprint -->
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
 <!-- commit-log: release: bump version to v1.0.0 for stable production release -->
+<!-- commit-log: perf(render): memoize legal move targets calculation on square selection -->
