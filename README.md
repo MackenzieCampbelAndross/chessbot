@@ -152,3 +152,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(ui): add tooltips to captured pieces displaying material value -->
 <!-- commit-log: docs(testing): update unit and integration test coverage summary -->
 <!-- commit-log: chore(deps): audit react and vite build footprint -->
+<!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
