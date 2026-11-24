@@ -139,3 +139,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(controller): support game state recovery from corrupted local storage -->
 <!-- commit-log: test(engine): verify alpha-beta search visits fewer nodes than minimax -->
 <!-- commit-log: refactor(eval): balance endgame king centralisation incentive bonus -->
+<!-- commit-log: style(board): refine light and dark square contrast for accessibility -->
