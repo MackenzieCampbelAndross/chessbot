@@ -150,3 +150,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(controller): reset redo stack when a new branching move is committed -->
 <!-- commit-log: perf(engine): prioritize capture moves with MVV-LVA heuristic sorting -->
 <!-- commit-log: feat(ui): add tooltips to captured pieces displaying material value -->
+<!-- commit-log: docs(testing): update unit and integration test coverage summary -->
