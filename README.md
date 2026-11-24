@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(eval): balance endgame king centralisation incentive bonus -->
 <!-- commit-log: style(board): refine light and dark square contrast for accessibility -->
 <!-- commit-log: fix(enpassant): properly remove enemy pawn on diagonal en passant capture -->
+<!-- commit-log: perf(board): use static lookup arrays for rank and file conversions -->
