@@ -156,3 +156,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: release: bump version to v1.0.0 for stable production release -->
 <!-- commit-log: perf(render): memoize legal move targets calculation on square selection -->
 <!-- commit-log: feat(pgn): add support for FEN import directly via modal textarea -->
+<!-- commit-log: test(eval): verify symmetric score for inverse board positions -->
